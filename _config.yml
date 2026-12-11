@@ -8,10 +8,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : Lindsey
+title                    : Lindsey McBride
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
-name                     : Lindsey
+name                     : Lindsey McBride
 description              : Lindsey - Projects and CV 
 baseurl                  : "portfolio-lm892" # Set this to "portfolio-<your-github-username>" 
 url                      : "https://lm892portfolio.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
