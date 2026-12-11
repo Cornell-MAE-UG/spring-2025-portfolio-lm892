@@ -5,10 +5,24 @@ description: 4300 Final Essay
 ---
 
 BACKGROUND
-	The Boeing 737 MAX is a case study frequently referenced when discussing the ethics of engineering, especially the breakdown thereof. This aircraft was announced in response to Airbus—a major competitor of Boeing—announcing the A320 NEO. This was a more fuel-efficient version of the already popular A320. Boeing tried to do the same with the 737 MAX by replacing the existing engines with larger, more efficient ones. The benefit of this decision is that by keeping the airframe essentially the same, Boeing would avoid expensive certification procedures—by avoiding certifying the aircraft as a completely new aircraft—and expensive training—because simple modifications wouldn’t require simulator training for pilots already trained on the 737. However, the modifications would prove to be anything but simple. 
-	Using larger engines caused the aerodynamics of the aircraft to change, possibly resulting in a nose-up stall. In order to combat this problem, Boeing implemented the MCAS software. This software would detect a high angle of attack, which leads to stall, and forcibly correct the aircraft by deflecting the horizontal stabilizer and pushing the nose of the aircraft down. This software was not disclosed to the FAA or to pilots. 
-	There were numerous problems with this software. First, it only relied on one angle of attack sensor, which reduced redundancy in the system. At first, this system was only applied to regular flight. However, it would later be expanded to include the low-speed flight of takeoff, where mistakes are most dangerous. Additionally, the control authority of the system was increased, allowing stronger deflection of the horizontal stabilizer. 
-	These problems paired with the lack of pilot awareness would spell disaster. Lion Air Flight 610 was the first to pay. An erroneous angle of attack sensor would cause MCAS to activate during takeoff, repetitively pushing the nose down. The pilots fought for control but ultimately lost; the plane crashed and killed all 189 people onboard. 
+	The Boeing 737 MAX is a case study frequently referenced when discussing the ethics of engineering, especially the breakdown thereof. 
+This aircraft was announced in response to Airbus—a major competitor of Boeing—announcing the A320 NEO. This was a more fuel-efficient 
+version of the already popular A320. Boeing tried to do the same with the 737 MAX by replacing the existing engines with larger, more 
+efficient ones. The benefit of this decision is that by keeping the airframe essentially the same, Boeing would avoid expensive 
+certification procedures—by avoiding certifying the aircraft as a completely new aircraft—and expensive training—because simple 
+modifications wouldn’t require simulator training for pilots already trained on the 737. However, the modifications would prove to be 
+anything but simple.  \
+	Using larger engines caused the aerodynamics of the aircraft to change, possibly resulting in a nose-up stall. In order to combat this 
+problem, Boeing implemented the MCAS software. This software would detect a high angle of attack, which leads to stall, and forcibly 
+correct the aircraft by deflecting the horizontal stabilizer and pushing the nose of the aircraft down. This software was not disclosed to 
+the FAA or to pilots.  \
+	There were numerous problems with this software. First, it only relied on one angle of attack sensor, which reduced redundancy in the 
+system. At first, this system was only applied to regular flight. However, it would later be expanded to include the low-speed flight of 
+takeoff, where mistakes are most dangerous. Additionally, the control authority of the system was increased, allowing stronger deflection 
+of the horizontal stabilizer.  \
+	These problems paired with the lack of pilot awareness would spell disaster. Lion Air Flight 610 was the first to pay. An erroneous 
+angle of attack sensor would cause MCAS to activate during takeoff, repetitively pushing the nose down. The pilots fought for control but 
+ultimately lost; the plane crashed and killed all 189 people onboard.  \
 	These issues were caused by multiple breakdowns in the chain of communication, from the engineers to the test pilots to the public. 
 
 BREAKDOWNS IN THE CHAIN
