@@ -3,7 +3,7 @@ layout: project
 title: Wind Turbine Blade
 description: 4272 Final Design Project
 technologies: [Fusion360, MATLAB]
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/blade-testing.jpg
 ---
 # Project Overview
 This was the final project for MAE 4272: Fluids and Heat Transfer Laboratory. The goal of the project was to design and test a small-scale wind turbine that produced the most power while remaining below 2000 rpm. The blades were 3D printed using grey resin. Multiple geometric constraints were provided due to the geometry of the hub and wind tunnel. For example, the blades could not be longer than 6 in and the hub connection design was provided. 
