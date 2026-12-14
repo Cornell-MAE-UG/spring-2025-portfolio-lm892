@@ -28,5 +28,5 @@ View of blade CAD
 View of blade CAD
 <img src="{{ 'assets/images/blade-testing.jpg' | relative_url }}" 
      alt="Blade Testing"
-     style="width: 100%; max-width: 600px; height: auto;">
+     style="width: 100%; max-width: 500px; height: auto;">
 Testing setup
