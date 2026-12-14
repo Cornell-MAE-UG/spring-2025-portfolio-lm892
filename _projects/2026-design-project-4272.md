@@ -19,7 +19,7 @@ My role was primarily working the MATLAB script to calculate maximum torque and 
 
 # Figures
 ![Power Curve]({{ "assets/images/power-curve.png" | relative_url }}){: class="image"}  \
-Power Curve for our blade. Blade 7 is a different blade geometry provided by the lab. We wanted to outperform this blade, which we did.  \ 
+Power Curve for our blade. Blade 7 is a different blade geometry provided by the lab. We wanted to outperform this blade, which we did.  \
 ![Lift and Drag]({{ "assets/images/lift-and-drag.png" | relative_url }}){: class="image"}  \
 Lift and drag coefficients as a function of angle of attack from airfoiltools.com. These plots are how we determined the optimal angle of attack for our blade. Additionally, this shows the lift and drag coefficients we used for our MATLAB script.   \
 ![View 1]({{ "assets/images/blade-view-1.png" | relative_url }}){: class="image"}  \
