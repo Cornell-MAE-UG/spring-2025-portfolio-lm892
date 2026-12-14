@@ -24,4 +24,4 @@ My role was primarily working the MATLAB script to calculate maximum torque and 
 ![View 2]({{ "assets/images/blade-view-2.png" | relative_url }}){: class="image"}
 <img src="{{ 'assets/images/blade-testing.jpg' | relative_url }}" 
      alt="Blade Testing"
-     style="width: 100%; max-width: 800px; height: auto;">
+     style="width: 100%; max-width: 600px; height: auto;">
