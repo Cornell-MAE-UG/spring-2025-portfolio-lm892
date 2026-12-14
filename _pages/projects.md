@@ -1,6 +1,6 @@
 ---
 layout: default
-title: <Your Name> - Portfolio
+title: Lindsey McBride - Portfolio
 permalink: /projects/
 ---
 
