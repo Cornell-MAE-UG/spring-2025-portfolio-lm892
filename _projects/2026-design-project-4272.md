@@ -18,4 +18,5 @@ To test our blade we placed it in a wind tunnel attached to a torque break. Star
 My role was primarily working the MATLAB script to calculate maximum torque and stress. I also managed the spreadsheet that calculated twist of the blade. The whole team worked together to determine the design characteristics of the blade. 
 
 # Figures
-
+![Profile Picture]({{ "assets/images/power-curve.png" | relative_url }}){: class="profile-image"}
+![Profile Picture]({{ "assets/images/profile-pic.jpg" | relative_url }}){: class="profile-image"}
