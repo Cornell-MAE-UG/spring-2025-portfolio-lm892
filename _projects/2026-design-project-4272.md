@@ -22,4 +22,4 @@ My role was primarily working the MATLAB script to calculate maximum torque and 
 ![Lift and Drag]({{ "assets/images/lift-and-drag.png" | relative_url }}){: class="image"}
 ![View 1]({{ "assets/images/blade-view-1.png" | relative_url }}){: class="image"}
 ![View 2]({{ "assets/images/blade-view-2.png" | relative_url }}){: class="image"}
-![Testing]({{ "assets/images/testing.jpg" | relative_url }}){: class="image"}
+![Testing]({{ "assets/images/blade-testing.jpg" | relative_url }}){: class="image"}
